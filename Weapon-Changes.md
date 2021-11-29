@@ -1,0 +1,106 @@
+[**Weapon Stats Spreadsheet**](https://docs.google.com/spreadsheets/d/1cAw2On5WIPHb31GaRuGyi9Qq2bmMfM_AP3s2jXNHIOA/edit?usp=sharing)
+
+### **Snipers**
+- **Military Rifle**
+    - Reload duration increased to 3.55 (Vanilla 3.33)
+    - Max movement spread increased to 7 (Vanilla: 3)
+    - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
+    - Damage dropoff range changed to 1200 (Vanilla: None)
+    - Clip size decreased to 25 (Vanilla: 30)
+    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Tank damage multiplier added (0.80x)
+- **Hunting Rifle**
+    - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
+    - Damage dropoff range changed to 1200 (Vanilla: None)
+    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Tank damage multiplier added (0.80x)
+- **AWP**
+    - Max movement spread increased to 7(Vanilla: 3)
+    - Damaged increased to 175 (Vanilla: 115)
+    - Damage dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
+    - Damage dropoff range changed to 1200 (Vanilla: None)
+    - Clip size decreased to 10 (Vanilla: 20)
+    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Tank damage multiplier added (1.15x)
+- **Scout**
+    - Damaged increased to 115 (Vanilla: 105)
+    - Reload duration decreased to 2.4s (Vanilla 2.9s)
+    - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
+    - Damage dropoff range changed to 1200 (Vanilla: None)
+    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Tank damage multiplier added (1.15x)
+---
+### **Assault Rifles** 
+- **AK47**
+    - Damage decreased to 50 (Vanilla: 58)
+    - Max range increased to 4650 (Vanilla: 3000)
+    - Damage dropoff range decreased to 1200 (Vanilla: 1500)
+    - Damage dropoff multiplier decreased to 0.95 (Vanilla: 0.97)
+    - Tank damage multiplier applied (0.95x)
+- **SCAR**
+    - Reload duration decreased to 3.1s (Vanilla 3.3s)
+    - Max range increased to 4200 (Vanilla: 3000)
+    - Damage dropoff range decreased to 1200 (Vanilla: 1500)
+    - Damage dropoff multiplier decreased to 0.95 (Vanilla: 0.97)
+    - Tank damage multiplier added (0.90x)
+- **M16**
+    - Damage increased to 38 (Vanilla: 33)
+    - Reload duration increased to 2.35s (Vanilla: 2.2s)
+    - Max range increased to 4200 (Vanilla: 3000)
+    - Damage dropoff range decreased to 1200 (Vanilla: 1500)
+    - Damage dropoff multiplier decreased to 0.87 (Vanilla: 0.97)
+    - Tank damage multiplier added (0.85x)
+- **SG552**
+    - Damage increased to 36 (Vanilla: 33)
+    - Reload duration decreased to 3.2s (Vanilla: 3.4s)
+    - Max range increased to 5400 (Vanilla: 3000)
+    - Damage dropoff range decreased to 1200 (Vanilla: 1500)
+    - Tank damage multiplier added (0.95x)
+---
+### **Autoshotguns**
+- **Tactical Shotgun**
+    - Reload duration increased to 0.473s per shell (Vanilla: 0.393s)
+    - Clip size decreased to 7 (Vanilla: 10)
+    - Damage dropoff range changed to 1200 (Vanilla: None) 
+- **Combat Shotgun**
+    - Reload duration increased to 0.473s per shell (Vanilla: 0.393s)
+    - Clip size decreased to 7 (Vanilla: 10)
+    - Damage dropoff range changed to 1200 (Vanilla: None) 
+---
+### **SMGS**
+- **MAC-10**
+    - Damage dropoff range decreased to 800 (Vanilla: 900)
+    - Damage dropoff multiplier decreased to 0.77 (Vanilla: 0.84)
+- **Uzi**
+    - Damage increased to 24 (Vanilla: 20)
+    - Reload duration decreased to 1.9s (Vanilla 2.24s)
+    - Damage dropoff range decreased to 800 (Vanilla: None)
+    - Damage dropoff multiplier increased to 0.85 (Vanilla: 0.84)
+    - Tank damage multiplier added (0.85x)
+- **MP5**
+    - Damage increased to 28 (Vanilla: 26)
+    - Reload duration decreased to 2.5s (Vanilla: 2.9s)
+    - Max range increased to 3200 (Vanilla 2500)
+    - Damage dropoff range decreased to 800 (Vanilla: None)
+    - Damage dropoff multiplier increased to 0.87 (Vanilla: 0.84)
+    - Tank damage multiplier added (0.95x)
+---
+### **Pump Shotguns**
+- **Pump Shotgun**
+    - Max range decreased to 2500 (Vanilla: 3000)
+    - Dropoff damage range changed to 800 (Vanilla: None)
+- **Chrome Shotgun**
+    - Max range decreased to 2500 (Vanilla: 3000)
+    - Dropoff damage range changed to 800 (Vanilla: None)
+---
+### **Pistols**
+- **Magnum**
+    - Max range decreased to 2500 (Vanilla: 3000)
+    - Dropoff damage range changed to 800 (Vanilla: None)
+    - Damage dropoff multiplier increased to 0.8 (Vanilla: 0.75)
+- **Pistol**
+    - Max range decreased to 2500 (Vanilla: 3000)
+    - Dropoff damage range changed to 800 (Vanilla: None)
+- **Dual Pistols**
+    - Max range decreased to 2500 (Vanilla: 3000)
+    - Dropoff damage range changed to 800 (Vanilla: None)
