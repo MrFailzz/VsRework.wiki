@@ -15,7 +15,7 @@
     - Reserve ammo decreased to 120 (Vanilla: 180)
     - Tank damage multiplier added (0.80x)
 - **AWP**
-    - Max movement spread increased to 7(Vanilla: 3)
+    - Max movement spread increased to 7 (Vanilla: 3)
     - Damaged increased to 175 (Vanilla: 115)
     - Damage dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
     - Damage dropoff range changed to 1200 (Vanilla: None)
