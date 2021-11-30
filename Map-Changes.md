@@ -66,12 +66,12 @@
 
 #### **Map 2**
 - **Props**
-	- **Overhaul** Added more fencing at the bottom of the slide to limit how far survivors can back pedal.
-		[Image](https://i.imgur.com/rA6p54j.jpg)
+	- Added more fencing at the bottom of the slide to help tank fights, and give infected more opportunities to spawn.
+		[Image](https://i.imgur.com/5pzCPqf.jpg)
 	- **Overhaul** Changed pathing after the slide. Survivors no longer go up the stairs to the next medical cabinet, and instead go underneath the room and climb over a food truck.
-		[Image](https://i.imgur.com/nMNJEwC.jpg)
+		[Images](https://imgur.com/a/iLJtRIS)
 	- **Overhaul** Added a ladder to get back up to the balcony area after the new one way drop. Added a new room for survivors to go into.
-		[Image](https://imgur.com/a/d9S0AEE)
+		[Images](https://imgur.com/a/d9S0AEE)
 - **Ammo Piles**
     - Tent by the ramp before kiddyland.
         [Image](https://i.imgur.com/pCAeZlj.jpg)
