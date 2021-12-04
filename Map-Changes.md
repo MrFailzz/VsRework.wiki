@@ -186,6 +186,20 @@
 	- **Overhaul** Added more stuff under the green house where survivors typically fight tanks.
 		[Image](https://i.imgur.com/8nkS1Az.jpg)
 
+##### Map 2
+- **Director & Events**
+	- Removed extra witch spawns.
+- **Weapons & Items**
+	- Removed the Sniper spawn from the start saferoom.
+	- Replaced T2 weapon spawns with T1 spawns in the start saferoom.
+	- Added a medical cabinet into the small office.
+- **Props**
+	- Removed hittable cars at the gas station for consistency between maps.
+	- Added a ladder to get up to the catwalk in the Grinder area.
+	- Added pipes to allow survivors to cross the broken section of the catwalk.
+	- Added railings by the elevator event to discourage death charges.
+	- Added railings in the elevator so survivors can avoid spit.
+	- Blocked off survivors from going across the AC vent to get in the building by the start.
 ---
 ### Cold Stream
 #### **Map 1**
