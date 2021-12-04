@@ -186,7 +186,7 @@
 	- **Overhaul** Added more stuff under the green house where survivors typically fight tanks.
 		[Image](https://i.imgur.com/8nkS1Az.jpg)
 
-##### Map 2
+#### Map 2
 - **Director & Events**
 	- Removed extra witch spawns.
 - **Weapons & Items**
