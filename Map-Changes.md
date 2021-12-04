@@ -66,12 +66,12 @@
 
 #### **Map 2**
 - **Props**
-	- Added more fencing at the bottom of the slide to help tank fights, and give infected more opportunities to spawn.
-		[Image](https://i.imgur.com/5pzCPqf.jpg)
-	- **Overhaul** Changed pathing after the slide. Survivors no longer go up the stairs to the next medical cabinet, and instead go underneath the room and climb over a food truck.
-		[Images](https://imgur.com/a/iLJtRIS)
-	- **Overhaul** Added a ladder to get back up to the balcony area after the new one way drop. Added a new room for survivors to go into.
-		[Images](https://imgur.com/a/d9S0AEE)
+	- Added more fencing at the bottom of the slide to give infected more opportunities to spawn.
+		[Image](https://i.imgur.com/fg6Xn6h.jpg)
+	- Added a new gift shop in the unused room before the one way drop.
+		[Images](https://imgur.com/a/P4RfUMT)
+	- New area after the one way drop. Survivors can now climb up to the small balcony and enter a new storage room.
+		[Images](https://imgur.com/a/TPLN7MD)
 - **Ammo Piles**
     - Tent by the ramp before kiddyland.
         [Image](https://i.imgur.com/pCAeZlj.jpg)
@@ -185,3 +185,10 @@
 		[Image](https://i.imgur.com/dQQrsXI.jpg)
 	- **Overhaul** Added more stuff under the green house where survivors typically fight tanks.
 		[Image](https://i.imgur.com/8nkS1Az.jpg)
+
+---
+### Cold Stream
+#### **Map 1**
+- **Director & Events**
+	- Removed the bunker horde event, and made it permanently open. 
+		[Image](https://i.imgur.com/pcEmubL.jpg)
