@@ -45,17 +45,14 @@
     - Tank damage multiplier added (0.90x)
 - **M16**
     - Damage increased to 38 (Vanilla: 33)
-    - Reload duration increased to 2.35s (Vanilla: 2.2s)
     - Max range increased to 4200 (Vanilla: 3000)
     - Damage dropoff range decreased to 1200 (Vanilla: 1500)
     - Damage dropoff multiplier decreased to 0.87 (Vanilla: 0.97)
     - Tank damage multiplier added (0.85x)
 - **SG552**
-    - Damage increased to 36 (Vanilla: 33)
-    - Reload duration decreased to 3.2s (Vanilla: 3.4s)
+    - Reload duration decreased to 2.75s (Vanilla: 3.4s)
     - Max range increased to 5400 (Vanilla: 3000)
     - Damage dropoff range decreased to 1200 (Vanilla: 1500)
-    - Tank damage multiplier added (0.95x)
 ---
 ### **Autoshotguns**
 - **Tactical Shotgun**
