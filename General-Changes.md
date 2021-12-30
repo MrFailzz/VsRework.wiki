@@ -1,5 +1,5 @@
 ### **Bug Fixes**
-- Hittables will now give the correct amount of damage points.
+- Hittables will now give the correct amount of damage points
 ---
 ### **Scoring Changes**
 - Defib penalty has been increased to 100pts (Vanilla: 25pt)
@@ -21,12 +21,11 @@
 - Laser sight accuracy buff has been reduced by 67%
 ---
 ### **Infected Changes**
-- Jockey resistance has been removed
-- Jockey riding speed has been decreased by 4%
-- Special infected will no longer get slowed down when shot
-- Special infected no longer stay permanently ignited. Fire will now extinguish in 12s.
+- Jockey resistance has been removed, and their riding speed has been decreased by 4%
+- Special infected (excluding the Tank) will no longer get slowed down when shot
+- Special infected no longer stay permanently ignited. Fire will now extinguish in 15s.
 - Infected can now break down doors with 1 attack
 - Witch damage to incapped survivors has been increased by 133%
-- Tank slow down when being shot has been reduced by 50%. Slowdown range has been reduced to 250 (Vanilla: 400).
+- Tank slow down has been reworked. Every bullet applies a very small amount of slowdown which stacks with continuous firing, and only specific weapons can apply slowdown. 
 - Tanks can now choose which rock they throw (Mouse2/E/R)
 - Hittables will now glow for the infected team after being hit
