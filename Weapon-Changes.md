@@ -41,11 +41,16 @@
     - Max range increased to 4000 (Vanilla: 3000)
     - Damage dropoff range decreased to 1000 (Vanilla: 1500)
     - Damage dropoff multiplier decreased to 0.95 (Vanilla: 0.97)
+    - Increased spread per shot to 0.8 (Vanilla: 0.75)
+    - Increased min stand spread to 0.8 (Vanilla: 0.6)
 - **SG552**
     - Damage decreased to 30 (Vanilla: 33)
     - Reload duration decreased to 2.8s (Vanilla: 3.4s)
     - Max range increased to 4000 (Vanilla: 3000)
     - Damage dropoff range decreased to 1000 (Vanilla: 1500)
+    - Decreased spread per shot to 0.6 (Vanilla: 0.75)
+    - Decreased min stand spread to 0.4 (Vanilla 0.6)
+
 ---
 ### **Autoshotguns**
 - **Tactical Shotgun**
@@ -63,6 +68,7 @@
     - Reload duration decreased to 1.9s (Vanilla 2.24s)
     - Damage dropoff range decreased to 750 (Vanilla: None)
     - Damage dropoff multiplier increased to 0.87 (Vanilla: 0.84)
+    - Decreased spread per shot to 0.28 (Vanilla: 0.32)
 - **MP5**
     - Damage increased to 27 (Vanilla: 26)
     - Reload duration decreased to 2.4s (Vanilla: 2.9s)
