@@ -1,4 +1,4 @@
-### **Bug Fixes**
+### **QOL Fixes**
 - Hittables will now give the correct amount of damage points
 ---
 ### **Scoring Changes**
