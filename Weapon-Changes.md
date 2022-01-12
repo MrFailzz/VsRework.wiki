@@ -3,26 +3,23 @@
 ### **Snipers**
 - **Military Rifle**
     - Damage decreased to 80 (Vanilla: 90)
-    - Reload duration increased to 3.55 (Vanilla 3.33)
+    - Reload duration increased to 3.8 (Vanilla 3.33)
     - Max movement spread increased to 4 (Vanilla: 3)
     - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
     - Damage dropoff range changed to 1000 (Vanilla: None)
     - Reserve ammo decreased to 120 (Vanilla: 180)
-    - Tank damage multiplier added (0.90x)
 - **Hunting Rifle**
     - Damage decreased to 80 (Vanilla: 90)
     - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
     - Damage dropoff range changed to 1000 (Vanilla: None)
     - Reserve ammo decreased to 120 (Vanilla: 180)
-    - Tank damage multiplier added (0.90x)
 - **AWP**
-    - Max movement spread increased to 5 (Vanilla: 3)
-    - Damaged increased to 175 (Vanilla: 115)
+    - Max movement spread increased to 4 (Vanilla: 3)
+    - Damaged increased to 200 (Vanilla: 115)
     - Damage dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
     - Damage dropoff range changed to 1000 (Vanilla: None)
     - Clip size decreased to 10 (Vanilla: 20)
     - Reserve ammo decreased to 120 (Vanilla: 180)
-    - Tank damage multiplier added (1.15x)
 - **Scout**
     - Damaged increased to 115 (Vanilla: 105)
     - Reload duration decreased to 2.5s (Vanilla 2.9s)
@@ -33,46 +30,36 @@
 ### **Assault Rifles** 
 - **AK47**
     - Damage decreased to 55 (Vanilla: 58)
-    - Max range increased to 4000 (Vanilla: 3000)
     - Damage dropoff range decreased to 1000 (Vanilla: 1500)
 - **SCAR**
-    - Max range increased to 4000 (Vanilla: 3000)
     - Damage dropoff range decreased to 1000 (Vanilla: 1500)
-    - Damage dropoff multiplier decreased to 0.95 (Vanilla: 0.97)
 - **M16**
-    - Max range increased to 4000 (Vanilla: 3000)
     - Damage dropoff range decreased to 1000 (Vanilla: 1500)
-    - Damage dropoff multiplier decreased to 0.95 (Vanilla: 0.97)
-    - Increased spread per shot to 0.8 (Vanilla: 0.75)
-    - Increased min stand spread to 0.8 (Vanilla: 0.6)
+    - Decreased min stand spread to 0.35 (Vanilla: 0.6)
     - Slowdown per bullet changed to 0.378
 - **SG552**
-    - Damage decreased to 30 (Vanilla: 33)
-    - Reload duration decreased to 2.8s (Vanilla: 3.4s)
-    - Max range increased to 4000 (Vanilla: 3000)
+    - Reload duration decreased to 2.9s (Vanilla: 3.4s)
     - Damage dropoff range decreased to 1000 (Vanilla: 1500)
-    - Decreased spread per shot to 0.6 (Vanilla: 0.75)
-    - Decreased min stand spread to 0.4 (Vanilla 0.6)
     - Slowdown per bullet changed to 0.378
 ---
 ### **Autoshotguns**
 - **Tactical Shotgun**
-    - Damage reduced to 20 (Vanilla: 23)
+    - 
 - **Combat Shotgun**
-    - Damage reduced to 25 (Vanilla: 28)
+    - 
 ---
 ### **SMGS**
 - **MAC-10**
     - Damage dropoff multiplier decreased to 0.80 (Vanilla: 0.84)
     - Slowdown per bullet changed to 0.189
 - **Uzi**
-    - Reload duration decreased to 1.9s (Vanilla 2.24s)
+    - Reload duration decreased to 2.1s (Vanilla 2.24s)
     - Damage dropoff multiplier increased to 0.87 (Vanilla: 0.84)
     - Decreased spread per shot to 0.28 (Vanilla: 0.32)
     - Slowdown per bullet changed to 0.378
 - **MP5**
     - Damage increased to 27 (Vanilla: 26)
-    - Reload duration decreased to 2.4s (Vanilla: 2.9s)
+    - Reload duration decreased to 2.6s (Vanilla: 2.9s)
     - Slowdown per bullet changed to 0.378
 ---
 ### **Pump Shotguns**
