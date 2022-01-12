@@ -12,7 +12,7 @@
 ---
 ### **Survivor Changes**
 - Friendly fire from guns has been removed
-- Survivors respawn health has been reduced to 35 (Vanilla: 50)
+- Survivors respawn health has been reduced to 40 (Vanilla: 50)
 ---
 ### **Item Changes**
 - First aid kits now only heal 75% of the survivors lost HP (Vanilla: 80%)
