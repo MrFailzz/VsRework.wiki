@@ -2,6 +2,7 @@
 - Hittables will now give the correct amount of damage points
 ---
 ### **Scoring Changes**
+- Health Bonus scoring to replace regular survival bonus. Max bonus for every map is worth half the amount of distance points possible.
 - Defib penalty has been increased to 100pts (Vanilla: 25pt)
 ---
 ### **Director Changes**
@@ -15,14 +16,13 @@
 - Survivors respawn health has been reduced to 40 (Vanilla: 50)
 ---
 ### **Item Changes**
-- First aid kits now only heal 75% of the survivors lost HP (Vanilla: 80%)
+- Added an item limit for every map as follows: 8 pills, 4 adrenaline, 6 pipes, 6 mollies, and 3 biles max per map.
 - Melee weapon damage against the tank has been reduced by 30%
 - Molotov spread radius has been reduced by 50%
 - Laser sight accuracy buff has been reduced by 67%
 ---
 ### **Infected Changes**
 - Jockey resistance has been removed, and their riding speed has been decreased by 4%
-- Special infected (excluding the Tank) will no longer get slowed down when shot
 - Special infected no longer stay permanently ignited. Fire will now extinguish in 15s.
 - Infected can now break down doors with 1 attack
 - Witch damage to incapped survivors has been increased by 133%
