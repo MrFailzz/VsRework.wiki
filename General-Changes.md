@@ -2,14 +2,14 @@
 - Hittables will now give the correct amount of damage points
 ---
 ### **Scoring Changes**
-- Health Bonus scoring to replace regular survival bonus. Max bonus for every map is worth half the amount of distance points possible.
-- Defib penalty has been increased to 100pts (Vanilla: 25pt)
+- Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth the same as the maximum distance points on the map being played. 
+- Defib penalty has been increased to 100pts (Vanilla: 25pts)
 ---
 ### **Director Changes**
 - Wandering witches have been removed
 - Random hordes have been removed
-- Tanks and Witches are now guaranteed to spawn on every map
-- Tanks and Witches should spawn in the same spot for both teams
+- Tanks and Witches are now guaranteed to spawn on every map.
+- Tanks and Witches are forced to spawn in the same spot for both teams
 ---
 ### **Survivor Changes**
 - Friendly fire from guns has been removed
@@ -19,7 +19,7 @@
 - Added an item limit for every map as follows: 8 pills, 4 adrenaline, 6 pipes, 6 mollies, and 3 biles max per map.
 - Melee weapon damage against the tank has been reduced by 30%
 - Molotov spread radius has been reduced by 50%
-- Laser sight accuracy buff has been reduced by 67%
+- Laser sight accuracy buff has been changed to 20%. (Vanilla: 80%)
 ---
 ### **Infected Changes**
 - Jockey resistance has been removed, and their riding speed has been decreased by 4%
