@@ -16,8 +16,6 @@
 		
 #### **Map 2**
 - **Items & Weapons**
-    - Medical cabinet added in the grocery store by the cola.
-        [Image](https://i.imgur.com/rNnolxP.jpg)
 
 #### **Map 3**
 - **Director & Events**
@@ -26,12 +24,8 @@
     - **Overhaul** Event pathing has been changed. Escalators will now spawn on the right side of the room during the gauntlet event. 
         [Image](https://i.imgur.com/0u1dudx.jpg) 
 - **Props**
-    - Added a barrier to prevent survivors going all the way down the hallway leading to the toystore room. 
-        [Image](https://i.imgur.com/uGE6TRI.jpg) 
     - Infected are now able to break the bathroom wall and use this as a path to get to the survivors instead of using the ventilation shaft. 
         [Images](https://imgur.com/a/qjzbZJw)
-    - Added a scaffold to nerf the death pull on the escalator to try and encourage more variety in where infected choose to attack. Survivors can still take fall damage but won't die if pulled off. 
-        [Image](https://i.imgur.com/1Uyl6n8.jpg)
     - Added barriers to the top floor to prevent survivors from back pedaling the whole time during tank fights. 
         [Images](https://imgur.com/a/P4iSSZq)
 - **Ammo Piles**
@@ -87,8 +81,6 @@
 
 #### **Map 4**
 - **Items & Weapons**
-    - Medical cabinet added in the booth before the barn. 
-        [Image](https://i.imgur.com/kAG6Atv.jpg)
 - **Ammo Piles**
     - Picnic tables outside the barn.
         [Image](https://i.imgur.com/JDNvsmi.jpg)
@@ -98,17 +90,11 @@
     - Rescue helicopter is now forced to land on the left side of the concert area. 
         [Image](https://i.imgur.com/81iDXvv.jpg)
 - **Props**
-    - Fence added onto both the right and left bathrooms at the top of the seating area to allow infected to spawn a bit easier. 
-        [Images](https://imgur.com/a/Sd1fJyH)
         
 ---
 ### Swamp Fever
 #### **Map 1**
 - **Weapons & Items**
-    - Medical cabinet added into the standard holdout house by the ferry event.
-        [Image](https://i.imgur.com/wUAAp4Q.jpg)
-    - Changed the guaranteed sniper spawn to a hunting rifle and moved it to outside one of the shanty houses.
-        [Images](https://imgur.com/a/FgQl5cJ)
 - **Props**
     - Added SUV on the road outside the start saferoom.
         [Image](https://i.imgur.com/EHCPjZN.jpg)
@@ -146,8 +132,6 @@
 
 #### **Map 3**
 - **Weapons & Items**
-    - Added a medical cabinet in the shack leading to the swamp area
-        [Image](https://i.imgur.com/OSJ4bok.jpg)
 - **Props**
     - Added several "hunting platforms" in some of the trees in the swamp area.
         [Images](https://imgur.com/a/bfBs70s)
@@ -197,7 +181,6 @@
 	- Removed hittable cars at the gas station for consistency between maps.
 	- Added a ladder to get up to the catwalk in the Grinder area.
 	- Added pipes to allow survivors to cross the broken section of the catwalk.
-	- Added railings by the elevator event to discourage death charges.
 	- Added railings in the elevator so survivors can avoid spit.
 	- Blocked off survivors from going across the AC vent to get in the building by the start.
 ---
