@@ -1,6 +1,7 @@
 ### **QOL Fixes**
 - Hittables will now give the correct amount of damage points.
 - Hittables will now glow for the infected team after being hit.
+- Tanks and Witches are forced to spawn in the same spot for both teams.
 ---
 ### **Scoring Changes**
 - Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth the same as the maximum distance points on the map being played. 
@@ -10,7 +11,6 @@
 - Wandering witches have been removed.
 - Random hordes have been removed.
 - Tanks and Witches are now guaranteed to spawn on every map.
-- Tanks and Witches are forced to spawn in the same spot for both teams.
 ---
 ### **Survivor Changes**
 - Friendly fire from guns has been removed.
