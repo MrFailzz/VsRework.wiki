@@ -4,7 +4,7 @@
 - Tanks and Witches are forced to spawn in the same spot for both teams.
 ---
 ### **Scoring Changes**
-- Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth the same as the maximum distance points on the map being played. 
+- Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth half of the distance points on the map being played. 
 - Defib penalty has been increased to 100pts. (Vanilla: 25pts)
 ---
 ### **Director Changes**
