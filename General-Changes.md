@@ -17,10 +17,12 @@
 - Survivors respawn health has been reduced to 40. (Vanilla: 50)
 ---
 ### **Item Changes**
-- Added an item limit for every map as follows: 8 pills, 4 adrenaline, 6 pipes, 6 mollies, and 3 biles max per map.
+- Added an item limit for every map as follows: 10 pills, 4 adrenaline, 8 pipes, 8 mollies, and 3 biles max per map.
 - Melee weapon damage against the tank has been reduced by 30%.
 - Molotov spread radius has been reduced by 50%.
-- Laser sight accuracy buff has been changed to 20%. (Vanilla: 80%)
+- Laser sight accuracy buff has been changed to 25%. (Vanilla: 80%)
+- Adrenaline movement speed buff has been decreased to 240. (Vanilla: 260)
+- Adrenaline action speed buff has been decreased to 25%. (Vanilla: 50%)
 ---
 ### **Infected Changes**
 - Jockey resistance has been removed, and their riding speed has been decreased slightly.
