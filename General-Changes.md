@@ -10,7 +10,7 @@
 ### **Director Changes**
 - Wandering witches have been removed.
 - Random hordes have been removed.
-- Tanks and Witches are now guaranteed to spawn on every map.
+- Tanks are now guaranteed to spawn on every map.
 ---
 ### **Survivor Changes**
 - Friendly fire from guns has been removed.
