@@ -2,61 +2,57 @@
 
 ### **Snipers**
 - **Military Rifle**
-    - Damage decreased to 80 (Vanilla: 90)
-    - Reload duration increased to 3.8s (Vanilla 3.33s)
-    - Max movement spread increased to 4 (Vanilla: 3)
-    - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
-    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Damage decreased to 75 (from 90)
+    - Dropoff multiplier decreased to 0.98 (from 1.0)
+    - Reserve ammo decreased to 120 (from 180)
 - **Hunting Rifle**
-    - Damage decreased to 80 (Vanilla: 90)
-    - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
-    - Reserve ammo decreased to 120 (Vanilla: 180)
+	- Max movement spread increased to 4 (from 3)
+    - Damage decreased to 80 (from 90)
+    - Dropoff multiplier decreased to 0.98 (from 1.0)
+    - Reserve ammo decreased to 120 (from 180)
 - **AWP**
-    - Max movement spread increased to 4 (Vanilla: 3)
-    - Damaged increased to 200 (Vanilla: 115)
-    - Damage dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
-    - Clip size decreased to 10 (Vanilla: 20)
-    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Max movement spread increased to 4 (from 3)
+    - Damaged increased to 160 (from 115)
+    - Damage dropoff multiplier decreased to 0.98 (from 1.0)
+    - Clip size decreased to 10 (from 20)
+    - Reserve ammo decreased to 120 (from 180)
 - **Scout**
-    - Damaged increased to 115 (Vanilla: 105)
-    - Reload duration decreased to 2.5s (Vanilla 2.9s)
-    - Dropoff multiplier decreased to 0.98 (Vanilla: 1.0)
-    - Reserve ammo decreased to 120 (Vanilla: 180)
+    - Damaged increased to 115 (from 105)
+    - Reload duration decreased to 2.5s (from 2.9s)
+    - Dropoff multiplier decreased to 0.98 (from 1.0)
+    - Reserve ammo decreased to 120 (from 180)
 ---
 ### **Assault Rifles** 
 - **AK47**
-    - Damage decreased to 55 (Vanilla: 58)
-    - Spread per shot decreased to 1 (Vanilla: 1.6)
-    - Slowdown per bullet changed to 0.42
+    - Damage decreased to 52 (from 58)
+    - Max range increased to 3500 (from 3000)
+    - Gain range decreased to 500 (from 1500)
 - **SCAR**
-    - Slowdown per bullet changed to 0.42
+    - Max range increased to 3500 (from 3000)
+    - Gain range decreased to 500 (from 1500)
 - **M16**
-    - Min stand spread decreased to 0.35 (Vanilla: 0.6)
-    - Max move spread decreased to 4 (Vanilla: 5)
-    - Slowdown per bullet changed to 0.42
+    - Max range increased to 3500 (from 3000)
+    - Gain range decreased to 500 (from 1500)
 - **SG552**
-    - Reload duration decreased to 2.9s (Vanilla: 3.4s)
-    - Slowdown per bullet changed to 0.42
+    - Damage increased to 44 (from 33)
+    - Cycle time increased to 0.13 (from 0.825)
+    - Max range increased to 3500 (from 3000)
+    - Gain range decreased to 500 (from 1500)
+    - Reload duration decreased to 2.7s (from 3.4s)
 ---
 ### **Autoshotguns**
 - **Tactical Shotgun**
-    - Damage dropoff multiplier decreased to 0.45
+    - Damage dropoff multiplier decreased to 0.50 (from 0.70)
 - **Combat Shotgun**
-    - Damage dropoff multiplier decreased to 0.45
+    - Damage dropoff multiplier decreased to 0.50 (from 0.70)
 ---
 ### **SMGS**
 - **MAC-10**
-    - Reload duration increased to 2.4s (Vanilla: 2.24s)
-    - Damage dropoff multiplier decreased to 0.80 (Vanilla: 0.84)
-    - Slowdown per bullet changed to 0.462
 - **Uzi**
-    - Damage dropoff multiplier increased to 0.87 (Vanilla: 0.84)
-    - Spread per shot decreased to 0.28 (Vanilla: 0.32)
-    - Slowdown per bullet changed to 0.462
+    - Damage increased to 22 (from 20)
 - **MP5**
-    - Damage increased to 27 (Vanilla: 26)
-    - Reload duration decreased to 2.6s (Vanilla: 2.9s)
-    - Slowdown per bullet changed to 0.462
+    - Damage increased to 27 (from 26)
+    - Reload duration decreased to 2.6s (from 2.9s)
 ---
 ### **Pump Shotguns**
 - **Pump Shotgun**
@@ -64,7 +60,6 @@
 ---
 ### **Pistols**
 - **Magnum**
-    - Max range decreased to 3000 (Vanilla: 3500)
-    - Damage dropoff multiplier increased to 0.8 (Vanilla: 0.75)
+    - Max range decreased to 3000 (from 3500)
 - **Pistol**
 - **Dual Pistols**
