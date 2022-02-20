@@ -60,6 +60,5 @@
 ---
 ### **Pistols**
 - **Magnum**
-    - Max range decreased to 3000 (from 3500)
 - **Pistol**
 - **Dual Pistols**
