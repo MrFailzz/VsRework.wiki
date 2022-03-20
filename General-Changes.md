@@ -19,8 +19,8 @@
 ### **Item Changes**
 - Added an item limit for every map as follows: 10 pills, 4 adrenaline, 8 pipes, 8 mollies, and 3 biles max per map.
 - Melee weapon damage against the tank has been reduced by 30%.
-- Molotov spread radius has been reduced by 50%.
-- Laser sight accuracy buff has been changed to 25%. (Vanilla: 80%)
+- Laser sight accuracy buff has been changed to 40%. (Vanilla: 80%)
+- Adrenaline duration has been decreased to 12s. (Vanilla: 15s)
 - Adrenaline movement speed buff has been decreased to 240. (Vanilla: 260)
 - Adrenaline action speed buff has been decreased to 25%. (Vanilla: 50%)
 ---
