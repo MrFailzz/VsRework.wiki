@@ -14,11 +14,11 @@
 ---
 ### **Survivor Changes**
 - Friendly fire from guns has been removed.
-- Survivors respawn health has been reduced to 40. (Vanilla: 50)
+- Survivors respawn health has been reduced to 45. (Vanilla: 50)
 ---
 ### **Item Changes**
 - Added an item limit for every map as follows: 10 pills, 4 adrenaline, 8 pipes, 8 mollies, and 3 biles max per map.
-- Melee weapon damage against the tank has been reduced by 30%.
+- Melee weapon damage against the tank has been reduced to 210 dmg.
 - Laser sight accuracy buff has been changed to 40%. (Vanilla: 80%)
 - Adrenaline duration has been decreased to 12s. (Vanilla: 15s)
 - Adrenaline movement speed buff has been decreased to 240. (Vanilla: 260)
@@ -29,5 +29,5 @@
 - Special infected no longer stay permanently ignited. Fire will now extinguish in 15s.
 - Infected can now break down doors in a single hit.
 - Witch damage per hit to incapped survivors has been increased to 20. (Vanilla: 15)
-- Tank slow down has been reworked. Every bullet applies a very small amount of slowdown which stacks with continuous firing, and only specific weapons can apply slowdown. 
+- Tank bullet slowdown range has been reduced to 300. (Vanilla: 400)
 - Tanks can now choose which rock they throw (Mouse2/E/R) 
