@@ -2,7 +2,8 @@
 
 ### **Snipers**
 - **Military Rifle**
-    - Damage decreased to 75 (from 90)
+    - Damage decreased to 80 (from 90)
+    - Reload duration increased to 3.8s (from 3.33s)
     - Dropoff multiplier decreased to 0.98 (from 1.0)
     - Reserve ammo decreased to 120 (from 180)
 - **Hunting Rifle**
@@ -24,18 +25,18 @@
 ---
 ### **Assault Rifles** 
 - **AK47**
-    - Damage decreased to 52 (from 58)
+    - Damage decreased to 54 (from 58)
     - Max range increased to 3500 (from 3000)
     - Gain range decreased to 500 (from 1500)
 - **SCAR**
     - Max range increased to 3500 (from 3000)
     - Gain range decreased to 500 (from 1500)
 - **M16**
+    - Damage increased to 34 (from 33)
     - Max range increased to 3500 (from 3000)
     - Gain range decreased to 500 (from 1500)
 - **SG552**
-    - Damage increased to 44 (from 33)
-    - Cycle time increased to 0.13 (from 0.825)
+    - Damage decreased to 32 (from 33)
     - Max range increased to 3500 (from 3000)
     - Gain range decreased to 500 (from 1500)
     - Reload duration decreased to 2.7s (from 3.4s)
@@ -52,7 +53,7 @@
     - Damage increased to 22 (from 20)
 - **MP5**
     - Damage increased to 27 (from 26)
-    - Reload duration decreased to 2.6s (from 2.9s)
+    - Reload duration decreased to 2.4s (from 2.9s)
 ---
 ### **Pump Shotguns**
 - **Pump Shotgun**
