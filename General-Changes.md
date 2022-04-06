@@ -14,20 +14,19 @@
 ---
 ### **Survivor Changes**
 - Friendly fire from guns has been removed.
-- Survivors respawn health has been reduced to 45. (Vanilla: 50)
+- Increased bot reaction time to incapped players to 250ms. (Vanilla: 500ms)
 ---
 ### **Item Changes**
-- Added an item limit for every map as follows: 10 pills, 4 adrenaline, 8 pipes, 8 mollies, and 3 biles max per map.
 - Melee weapon damage against the tank has been reduced to 210 dmg.
 - Laser sight accuracy buff has been changed to 40%. (Vanilla: 80%)
-- Adrenaline duration has been decreased to 12s. (Vanilla: 15s)
+- Adrenaline duration has been decreased to 10s. (Vanilla: 15s)
 - Adrenaline movement speed buff has been decreased to 240. (Vanilla: 260)
-- Adrenaline action speed buff has been decreased to 25%. (Vanilla: 50%)
 ---
 ### **Infected Changes**
+- Increased ghost spawn timer to be between 24-26s. (Vanilla: 20-24s)
 - Jockey resistance has been removed, and their riding speed has been decreased slightly.
 - Special infected no longer stay permanently ignited. Fire will now extinguish in 15s.
 - Infected can now break down doors in a single hit.
 - Witch damage per hit to incapped survivors has been increased to 20. (Vanilla: 15)
-- Tank bullet slowdown range has been reduced to 300. (Vanilla: 400)
-- Tanks can now choose which rock they throw (Mouse2/E/R) 
+- Tank bullet slowdown range has been reworked. Weapons do different amounts of slowdown, and the slowdown now takes longer to ramp up to maximum effect.
+- Tanks can now choose which rock they throw.
