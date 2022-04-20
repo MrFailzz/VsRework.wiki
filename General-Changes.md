@@ -5,7 +5,7 @@
 ---
 ### **Scoring Changes**
 - Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth half of the distance points on the map being played. 
-- Defib penalty has been increased to 100pts. (Vanilla: 25pts)
+- Defib penalty has been increased from 25pts to 100pts.
 ---
 ### **Director Changes**
 - Wandering witches have been removed.
@@ -17,12 +17,12 @@
 ---
 ### **Item Changes**
 - Melee weapon damage against the tank has been reduced to 210 dmg.
-- Laser sight accuracy buff has been changed to 40%. (Vanilla: 80%)
-- Adrenaline duration has been decreased to 10s. (Vanilla: 15s)
-- Adrenaline movement speed buff has been decreased to 250. (Vanilla: 260)
+- Laser sight accuracy buff has been decreased from 80% to 40%.
+- Adrenaline duration has been decreased from 15s to 10s.
+- Adrenaline movement speed buff has been decreased from 260 to 250.
 ---
 ### **Infected Changes**
-- Increased ghost spawn timer to be between 23-26s. (Vanilla: 20-24s)
+- Increased ghost spawn timer from 20-24s to 23-26s.
 - Removed survivors Jockey resistance while grabbed.
 - Reduced Jockeys riding movespeed slightly.
 - Infected can now break down doors in a single hit.
