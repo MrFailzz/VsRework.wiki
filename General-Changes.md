@@ -13,7 +13,7 @@
 - Tanks are now guaranteed to spawn on every map.
 ---
 ### **Survivor Changes**
-- Increased bot reaction time to incapped players to 250ms. (Vanilla: 500ms)
+- Increased bot reaction time to players being grabbed from 500ms to 250ms.
 ---
 ### **Item Changes**
 - Melee weapon damage against the tank has been reduced to 210 dmg.
