@@ -29,7 +29,7 @@
 ---
 ### **Boss Changes**
 - Witch damage per hit to incapped survivors has been increased from 15 to 20.
-- Decreased Tank movement speed from 210 to 200.
 - Removed Tank bullet slowdown.
+- Decreased Tank movement speed from 210 to 200.
 - Increased Tank burning time to kill from 90s to 150s.
 - Tanks can now choose which rock they throw.
