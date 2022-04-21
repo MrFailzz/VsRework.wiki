@@ -51,3 +51,7 @@
 ### **Pistols**
 - **Magnum**
     - Max range decreased from 3500 to 3000
+---
+### **Special Weapons**
+- **Grenade Launcher**
+    - Reserve ammo decreased from 30 to 10
