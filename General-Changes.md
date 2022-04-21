@@ -1,7 +1,8 @@
-### **QOL Fixes**
+### **QOL Changes**
 - Hittables will now give the correct amount of damage points.
 - Hittables will now glow for the infected team after being hit.
 - Tanks and Witches are forced to spawn in the same spot for both teams.
+- Decreased bot reaction time to players being grabbed from 500ms to 250ms.
 ---
 ### **Scoring Changes**
 - Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth half of the distance points on the map being played. 
@@ -10,9 +11,6 @@
 ### **Director Changes**
 - Random hordes have been removed.
 - Tanks are now guaranteed to spawn on every map.
----
-### **Survivor Changes**
-- Decreased bot reaction time to players being grabbed from 500ms to 250ms.
 ---
 ### **Item Changes**
 - Melee weapon damage against the tank has been reduced to 210 dmg.
