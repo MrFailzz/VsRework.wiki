@@ -3,61 +3,53 @@
 ### **Snipers**
 - **Military Rifle**
     - Added Tank damage multiplier of 0.9
-    - Reload duration increased to 3.6s (from 3.33s)
-    - Dropoff multiplier decreased to 0.98 (from 1.0)
-    - Max range decreased to 6000 (from 8192)
-    - Reserve ammo decreased to 120 (from 180)
+    - Reload duration increased from 3.33s to 3.6s
+    - Dropoff multiplier decreased from 1.0 to 0.98
+    - Max range decreased from 8192 to 6000
+    - Reserve ammo decreased from 180 to 120
 - **Hunting Rifle**
-	- Added Tank damage multiplier of 0.9
-    - Dropoff multiplier decreased to 0.98 (from 1.0)
-    - Max range decreased to 6000 (from 8192)
-    - Reserve ammo decreased to 120 (from 180)
+    - Added Tank damage multiplier of 0.9
+    - Dropoff multiplier decreased from 1.0 to 0.98
+    - Max range decreased to from 8192 6000
+    - Reserve ammo decreased from 180 to 120
 - **AWP**
-    - Max movement spread increased to 4 (from 3)
-    - Damaged increased to 150 (from 115)
-    - Damage dropoff multiplier decreased to 0.99 (from 1.0)
-    - Reserve ammo decreased to 120 (from 180)
+    - Max movement spread increased from 3 to 4
+    - Damaged increased from 115 to 150
+    - Damage dropoff multiplier from 1.0 decreased to 0.99
+    - Reserve ammo decreased from 180 to 120
 - **Scout**
-    - Damaged increased to 115 (from 105)
-    - Dropoff multiplier decreased to 0.99 (from 1.0)
-    - Reserve ammo decreased to 120 (from 180)
+    - Damaged increased from 105 to 115
+    - Dropoff multiplier from 1.0 decreased to 0.99
+    - Reserve ammo decreased from 180 to 120
 ---
 ### **Assault Rifles** 
 - **AK47**
     - Added Tank damage multiplier of 0.9
-    - Max range increased to 3500 (from 3000)
-    - Gain range decreased to 500 (from 1500)
+    - Gain range decreased from 1500 to 500
 - **SCAR**
-    - Max range increased to 3500 (from 3000)
-    - Gain range decreased to 500 (from 1500)
+    - Gain range decreased from 1500 to 500
 - **M16**
-    - Max range increased to 3500 (from 3000)
-    - Gain range decreased to 500 (from 1500)
+    - Gain range decreased from 1500 to 500
 - **SG552**
-    - Damage increased to 35 (from 33)
-    - Max range increased to 3500 (from 3000)
-    - Gain range decreased to 500 (from 1500)
+    - Damage increased from 33 to 35
+    - Gain range decreased from 1500 to 500
 ---
 ### **Autoshotguns**
 - **Tactical Shotgun**
-    - Max range decreased to 2500 (from 3000)
+    - Max range decreased from 3000 to 2500
 - **Combat Shotgun**
-    - Max range decreased to 2500 (from 3000)
+    - Max range decreased from 3000 to 2500
 ---
 ### **SMGS**
-- **MAC-10**
-- **Uzi**
 - **MP5**
-    - Reload duration decreased to 2.6s (from 2.9s)
+    - Reload duration decreased from 2.9s to 2.6s
 ---
 ### **Pump Shotguns**
 - **Pump Shotgun**
-    - Max range decreased to 2500 (from 3000)
+    - Max range decreased from 3000 to 2500
 - **Chrome Shotgun**
-    - Max range decreased to 2500 (from 3000)
+    - Max range decreased from 3000 to 2500
 ---
 ### **Pistols**
 - **Magnum**
-    - Max range decreased to 3000 (from 3500)
-- **Pistol**
-- **Dual Pistols**
+    - Max range decreased from 3500 to 3000
