@@ -48,8 +48,6 @@
 - **MP5**
     - Reload duration decreased from 2.9s to 2.6s
 ---
-### **Pump Shotguns**
----
 ### **Pistols**
 - **Magnum**
     - Max range decreased from 3500 to 3000
