@@ -6,49 +6,49 @@
     - Reload duration increased from 3.33s to 3.6s
     - Dropoff multiplier decreased from 1.0 to 0.98
     - Max range decreased from 8192 to 6000
+    - Gain range changed to 1000
     - Reserve ammo decreased from 180 to 120
 - **Hunting Rifle**
     - Added Tank damage multiplier of 0.9
     - Dropoff multiplier decreased from 1.0 to 0.98
-    - Max range decreased to from 8192 6000
-    - Reserve ammo decreased from 180 to 120
+    - Max range decreased to from 8192 to 6000
+    - Gain range changed to 1000
+    - Reserve ammo decreased from 150 to 120
 - **AWP**
     - Max movement spread increased from 3 to 4
     - Damaged increased from 115 to 150
     - Damage dropoff multiplier from 1.0 decreased to 0.99
+    - Gain range changed to 1000
     - Reserve ammo decreased from 180 to 120
 - **Scout**
     - Damaged increased from 105 to 115
     - Dropoff multiplier from 1.0 decreased to 0.99
+    - Gain range changed to 1000
     - Reserve ammo decreased from 180 to 120
 ---
 ### **Assault Rifles** 
 - **AK47**
     - Added Tank damage multiplier of 0.9
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 1000
 - **SCAR**
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 1000
 - **M16**
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 1000
 - **SG552**
     - Damage increased from 33 to 35
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 1000
 ---
 ### **Autoshotguns**
 - **Tactical Shotgun**
-    - Max range decreased from 3000 to 2500
+    - Changed Tank damage multiplier to 0.8
 - **Combat Shotgun**
-    - Max range decreased from 3000 to 2500
+    - Changed Tank damage multiplier to 0.8
 ---
 ### **SMGS**
 - **MP5**
     - Reload duration decreased from 2.9s to 2.6s
 ---
 ### **Pump Shotguns**
-- **Pump Shotgun**
-    - Max range decreased from 3000 to 2500
-- **Chrome Shotgun**
-    - Max range decreased from 3000 to 2500
 ---
 ### **Pistols**
 - **Magnum**
