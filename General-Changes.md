@@ -8,7 +8,6 @@
 - Defib penalty has been increased from 25pts to 100pts.
 ---
 ### **Director Changes**
-- Wandering witches have been removed.
 - Random hordes have been removed.
 - Tanks are now guaranteed to spawn on every map.
 ---
@@ -28,7 +27,7 @@
 - Infected can now break down doors in a single hit.
 ---
 ### **Boss Changes**
-- Witch damage per hit to incapped survivors has been increased from 15 to 20.
+- Witch damage to incapped survivors has been increased from 15 to 20.
 - Removed Tank bullet slowdown.
 - Decreased Tank movement speed from 210 to 200.
 - Increased Tank burning time to kill from 90s to 150s.
