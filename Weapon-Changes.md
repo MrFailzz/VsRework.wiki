@@ -29,13 +29,17 @@
 ### **Assault Rifles** 
 - **AK47**
     - Added Tank damage multiplier of 0.9
+    - Max range increased from 3000 to 4000
     - Gain range decreased from 1500 to 500
 - **SCAR**
+    - Max range increased from 3000 to 4000
     - Gain range decreased from 1500 to 500
 - **M16**
+    - Max range increased from 3000 to 4000
     - Gain range decreased from 1500 to 500
 - **SG552**
     - Damage increased from 33 to 35
+    - Max range increased from 3000 to 4000
     - Gain range decreased from 1500 to 500
 ---
 ### **Autoshotguns**
