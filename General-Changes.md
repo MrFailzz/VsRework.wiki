@@ -13,20 +13,19 @@
 - Tanks are now guaranteed to spawn on every map.
 ---
 ### **Item Changes**
-- Melee weapon damage against the tank has been reduced to 210 dmg.
+- Melee weapon damage against the tank has been reduced from 300 to 210 dmg.
 - Laser sight accuracy buff has been decreased from 80% to 40%.
 - Adrenaline duration has been decreased from 15s to 10s.
 - Adrenaline movement speed buff has been decreased from 260 to 250.
 ---
 ### **Infected Changes**
-- Increased ghost spawn timer from 20-24s to 23-26s.
-- Removed survivors Jockey resistance while grabbed.
-- Reduced Jockeys riding movespeed slightly.
+- Removed variance in Jockeys control while riding survivors.
+- Reduced Jockeys riding movespeed from 200 to 187. Note: Survivors movement direction can while grabbed increase/decrease this.
 - Infected can now break down doors in a single hit.
 ---
 ### **Boss Changes**
 - Witch damage to incapped survivors has been increased from 15 to 20.
 - Removed Tank bullet slowdown.
-- Decreased Tank movement speed from 210 to 200.
+- Decreased Tank movement speed from 210 to 205.
 - Increased Tank burning time to kill from 90s to 150s.
 - Tanks can now choose which rock they throw.
