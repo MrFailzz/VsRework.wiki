@@ -21,6 +21,7 @@
 ### **Infected Changes**
 - Removed variance in Jockeys control while riding survivors.
 - Reduced Jockeys riding movespeed from 200 to 187. Note: Survivors can still resist while grabbed which will increase/decrease the speed.
+- Reduced Boomer vomit interval from 30s to 25s.
 - Infected can now break down doors in a single hit.
 ---
 ### **Boss Changes**
