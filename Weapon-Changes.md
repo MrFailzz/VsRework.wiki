@@ -1,4 +1,4 @@
-[**Weapon Stats Spreadsheet**](https://docs.google.com/spreadsheets/d/1kwodyTxQyjCR84R9kk6IJhLtIVZVcA9mIeCUdBWVtp8/edit?usp=sharing)
+[**Weapon Stats Spreadsheet**](https://docs.google.com/spreadsheets/d/16utNE1_jFEvhGtBAFuFh7ouyxz8LnF8O8KTVxEhyHL4/edit?usp=sharing)
 
 ### **Snipers**
 - **Military Rifle**
