@@ -6,7 +6,7 @@
 ---
 ### **Scoring Changes**
 - Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth half of the distance points on the map being played. 
-- Defib penalty has been increased from 25pts to 100pts.
+- Defib penalty has been increased from 25pts to 50pts.
 ---
 ### **Director Changes**
 - Random hordes have been removed.
@@ -29,5 +29,5 @@
 - Witch damage to incapped survivors has been increased from 15 to 20.
 - Removed Tank bullet slowdown.
 - Decreased Tank movement speed from 210 to 205.
-- Increased Tank burning time to kill from 90s to 150s.
+- Increased Tank burning time to kill from 90s to 135s.
 - Tanks can now choose which rock they throw.
