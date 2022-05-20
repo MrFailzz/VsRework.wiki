@@ -38,7 +38,7 @@
     - Max range increased from 3000 to 4000
     - Gain range decreased from 1500 to 500
 ---
-### **Autoshotguns**
+### **T2 Shotguns**
 - **Tactical Shotgun**
     - Changed Tank damage multiplier to 0.8
 - **Combat Shotgun**
