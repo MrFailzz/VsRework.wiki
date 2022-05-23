@@ -48,7 +48,7 @@
 - **MAC-10**
     - Damage dropoff multiplier from 0.84 decreased to 0.80
 - **MP5**
-    - Reload duration decreased from 2.9s to 2.6s
+    - Reload duration decreased from 3.05s to 2.6s
 - **Uzi**
     - Damage dropoff multiplier from 0.84 increased to 0.87
 ---
