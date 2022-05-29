@@ -1,1 +1,52 @@
-stuff will go here eventually 😅 
+- Dark Carnival
+	- Map 1
+		- Added some bushes and trees to the starting area.
+		- Removed guaranteed Hunting Rifle spawn.
+		- Added a bus onto the highway after the motel.
+	- Map 2
+		- Added some fencing at the bottom of the slide.
+		- Opened up and detailed the closed off rooms by the carousel event. Sniper spawns in the one before the one way drop.
+	- Map 4
+		- Changed the horde event from a gauntlet event to a minifinale event. Horde is no longer infinite.
+	- Map 5
+		- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
+		
+- Death Toll
+	- Map 4
+		- Changed the horde event from a gauntlet event to a minifinale event. Horde is no longer infinite.
+		- Added a large dead tree by the front of the church.
+		- Added a truck by the back of the convenience store.
+		- Added a crashed bus near the military blockade at the start.
+		- Added an ambulance outside the offices in the parking lot.
+	- Map 5
+		- Added a roof onto the docks that infected can climb ontop of.
+		
+- Dead Air
+	- Map 4
+		- Added button to turn off the metal detector alarm, and stop the horde event.
+		
+- Blood Harvest
+	- Map 3
+		- Changed the horde event from a gauntlet event to a minifinale event. Horde is no longer infinite.
+	- Map 4
+		- Removed gauntlet event at the end of the map.
+		- Added new gauntlet event in the warehouse building. Survivors can turn it off by running to the office and pressing the button.
+		- Added optional one way drop behind the warehouse building. Survivors can skip the event if they decide to take this path.
+		- Added some extra flat traincars on the bridge at the end.
+		
+- Cold Stream
+	- Map 1
+		- Removed horde event at the bunker. It is now open by default.
+
+- Last Stand
+	- Map 1
+		- Added a ladder at the waterwheel house one way drop.
+		- Removed alarm car by the fire barricade.
+		- Changed Junkyard event to a holdout. Survivors no longer need to activate the generators.
+		- Added a guaranteed Tank spawn at the end of the junkyard event when survivors drop the cargo container. This is the only Tank spawn on the map now.
+		- Modified the overseer office in the junkyard to be a makeshift saferoom, and a more defensible holdout spot.
+		- Added rocks from Scavenge at the waterfall one way drop.
+	- Map 2
+		- Changed the finale type to Scavenge. Survivors will holdout for 2 panic waves, then the scavenge section will start, and once finished the boat will arrive shortly after. Tanks will now spawn during the scavenge section just like Passing or Dead Center.
+		- Increased gascans required on finale to 10. Extra can in the beach shack, and ontop the lighthouse.
+		- Added a hittable log on the beach.
