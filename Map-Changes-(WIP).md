@@ -1,7 +1,7 @@
 ### Dead Center
 - **Map 1**
-       - Added T1 weapons in the starting area.
-       - Added railings in the elevator.
+    - Added T1 weapons in the starting area.
+    - Added railings in the elevator.
 - **Map 3**
    - Changed mall alarm event pathing. Survivors now take the escalators on the right to get to the top floor.
    - Added barricades to block most of the third floor for survivors in the alarm event area.
@@ -21,13 +21,13 @@
 
 ### Swamp Fever
 -**Map 2**
-       - Increased fog density to limit survivor visibility.
-       - Added a hittable log at the early tank fight area.
-       - Added various rocks and trees in the early tank fight area.
+    - Increased fog density to limit survivor visibility.
+    - Added a hittable log at the early tank fight area.
+    - Added various rocks and trees in the early tank fight area.
        - Added extra bushes by the campfire.
 - **Map 3**
-       - Increased fog density to limit survivor visibility.
-       - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
+    - Increased fog density to limit survivor visibility.
+    - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
 		
 ### Death Toll
 - **Map 4**
