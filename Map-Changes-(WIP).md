@@ -3,8 +3,8 @@
        - Added T1 weapons in the starting area.
        - Added railings in the elevator.
 - **Map 3**
-- Changed mall alarm event pathing. Survivors now take the escalators on the right to get to the top floor.
-- Added barricades to block most of the third floor for survivors in the alarm event area.
+ - Changed mall alarm event pathing. Survivors now take the escalators on the right to get to the top floor.
+ - Added barricades to block most of the third floor for survivors in the alarm event area.
 
 ### Dark Carnival
 - **Map 1**
