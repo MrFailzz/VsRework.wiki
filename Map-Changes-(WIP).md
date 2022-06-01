@@ -20,7 +20,7 @@
 	- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
 
 ### Swamp Fever
--**Map 2**
+- **Map 2**
     - Increased fog density to limit survivor visibility.
     - Added a hittable log at the early tank fight area.
     - Added various rocks and trees in the early tank fight area.
