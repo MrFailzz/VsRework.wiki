@@ -1,3 +1,11 @@
+### Dead Center
+- **Map 1**
+       - Added T1 weapons in the starting area.
+       - Added railings in the elevator.
+- **Map 3**
+       - Changed mall alarm event pathing. Survivors now take the escalators on the right to get to the top floor.
+       - Added barricades to block most of the third floor for survivors in the alarm event area.
+
 ### Dark Carnival
 - **Map 1**
 	- Added some bushes and trees to the starting area.
@@ -10,6 +18,16 @@
 	- Changed the horde event from a gauntlet event to a minifinale event. Horde is no longer infinite.
 - **Map 5**
 	- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
+
+### Swamp Fever
+-**Map 2**
+       - Increased fog density to limit survivor visibility.
+       - Added a hittable log at the early tank fight area.
+       - Added various rocks and trees in the early tank fight area.
+       - Added extra bushes by the campfire.
+- **Map 3**
+       - Increased fog density to limit survivor visibility.
+       - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
 		
 ### Death Toll
 - **Map 4**
