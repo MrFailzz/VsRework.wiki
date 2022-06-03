@@ -5,6 +5,8 @@
 - **Map 3**
    - Changed mall alarm event pathing. Survivors now take the escalators on the right to get to the top floor.
    - Added barricades to block most of the third floor for survivors in the alarm event area.
+- **Map 4**
+   - Added railings in the elevator.
 
 ### Dark Carnival
 - **Map 1**
@@ -28,6 +30,19 @@
 - **Map 3**
     - Increased fog density to limit survivor visibility.
     - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
+
+### Hard Rain
+- **Map 1**
+   - Detailed the open area across from the green house tank fight. Now it is a construction site.
+   - Removed Hunting Rifle spawn.
+- **Map 2**
+   - Added some spools by the vents in The sugar mill area.
+   - Opened up and detailed the upper level cat walk in the grinder area. Optional path for survivors.
+   - Added railings in the elevator.
+- **Map 3**
+   - Added railings in the elevator.
+   - Opened up and detailed the upper level cat walk in the grinder area. Optional path and shortcut for the survivors that will cost them some fall DMG.
+   - Added optional event at the end of the level. Survivors can either take the one way drop at the vents or do the horde event by opening the sliding doors.
 		
 ### Death Toll
 - **Map 4**
