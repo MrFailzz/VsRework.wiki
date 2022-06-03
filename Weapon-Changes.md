@@ -12,9 +12,8 @@
     - Dropoff multiplier decreased from 1.0 to 0.98
     - Gain range changed to 500
 - **AWP**
-    - Max movement spread increased from 3 to 5
     - Damaged increased from 115 to 150
-    - Damage dropoff multiplier from 1.0 decreased to 0.99
+    - Damage dropoff multiplier from 1.0 decreased to 0.98
     - Gain range changed to 500
     - Reserve ammo decreased from 180 to 150
 - **Scout**
@@ -45,8 +44,6 @@
     - Changed Tank damage multiplier to 0.8
 ---
 ### **SMGS**
-- **MAC-10**
-    - Damage dropoff multiplier from 0.84 decreased to 0.80
 - **MP5**
     - Reload duration decreased from 3.05s to 2.6s
 - **Uzi**
