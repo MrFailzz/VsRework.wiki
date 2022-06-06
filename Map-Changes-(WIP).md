@@ -26,7 +26,7 @@
     - Increased fog density to limit survivor visibility.
     - Added a hittable log at the early tank fight area.
     - Added various rocks and trees in the early tank fight area.
-       - Added extra bushes by the campfire.
+    - Added extra bushes by the campfire.
 - **Map 3**
     - Increased fog density to limit survivor visibility.
     - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
