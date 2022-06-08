@@ -2,14 +2,15 @@
 
 ### **Snipers**
 - **Military Rifle**
-    - Added Tank damage multiplier of 0.85
-    - Reload duration increased from 3.3s to 3.6s
+    - Added Tank damage multiplier of 0.9
     - Dropoff multiplier decreased from 1.0 to 0.98
+   - Max range decreased from 8192 to 5000
     - Gain range changed to 500
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
     - Added Tank damage multiplier of 0.90
     - Dropoff multiplier decreased from 1.0 to 0.98
+   - Max range decreased to 6500
     - Gain range changed to 500
 - **AWP**
     - Damaged increased from 115 to 150
@@ -47,6 +48,7 @@
 - **MP5**
     - Reload duration decreased from 3.05s to 2.6s
 - **Uzi**
+   - Damage increased from 20 to 22
     - Damage dropoff multiplier from 0.84 increased to 0.87
 ---
 ### **T1 Shotguns**
