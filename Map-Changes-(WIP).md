@@ -3,8 +3,8 @@
     - Added T1 weapons in the starting area.
     - Added railings in the elevator.
 - **Map 3**
-   - Changed mall alarm event pathing. Survivors now take the escalators on the right to get to the top floor.
-   - Added barricades to block most of the third floor for survivors in the alarm event area.
+   - Hallway path is now random. The path to the toystore, and the stairwell can be open. Note: It will play the same path for each team/round.
+   - All escalators in the alarm event area will spawn. Survivors can now choose which path to take. 
 - **Map 4**
    - Added railings in the elevator.
 
@@ -17,7 +17,7 @@
 	- Added some fencing at the bottom of the slide.
 	- Opened up and detailed the closed off rooms by the carousel event. Sniper spawns in the one before the one way drop.
 - **Map 4**
-	- Changed the horde event from a gauntlet event to a minifinale event. Horde is no longer infinite.
+   - Path at the start is now random. Barricade in between the carnival tents can now spawn. Note: It will play the same path for each team/round.
 - **Map 5**
 	- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
 
@@ -42,11 +42,11 @@
 - **Map 3**
    - Added railings in the elevator.
    - Opened up and detailed the upper level cat walk in the grinder area. Optional path and shortcut for the survivors that will cost them some fall DMG.
-   - Added optional event at the end of the level. Survivors can either take the one way drop at the vents or do the horde event by opening the sliding doors.
+   - Added a new Witch event that is randomized. Survivors will have to traverse through an area with multiple Witches. They can spawn in either the abandoned building with the elevator, or the office building at the end. 
 		
 ### Death Toll
 - **Map 4**
-	- Changed the horde event from a gauntlet event to a minifinale event. Horde is no longer infinite.
+   - Added a metal panel to block the death charge at the start. 
 	- Added a large dead tree by the front of the church.
 	- Added a truck by the back of the convenience store.
 	- Added a crashed bus near the military blockade at the start.
