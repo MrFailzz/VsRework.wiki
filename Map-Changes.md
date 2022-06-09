@@ -2,7 +2,7 @@
 - **Map 1**
     - Added T1 weapons in the starting area.
     - Added railings in the elevator.
--**Map 2**
+- **Map 2**
    - Removed 3 out of 4 medkits in the gunshop.
 - **Map 3**
    - Hallway path is now random like Campaign mode. The path to the toystore, or the stairwell can be open. Note: It will play the same path for each team/round.
