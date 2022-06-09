@@ -2,6 +2,8 @@
 - **Map 1**
     - Added T1 weapons in the starting area.
     - Added railings in the elevator.
+-**Map 2**
+   - Removed 3 out of 4 medkits in the gunshop.
 - **Map 3**
    - Hallway path is now random. The path to the toystore, and the stairwell can be open. Note: It will play the same path for each team/round.
    - All escalators in the alarm event area will spawn. Survivors can now choose which path to take. 
@@ -80,6 +82,7 @@
 	- Modified the overseer office in the junkyard to be a makeshift saferoom, and a more defensible holdout spot.
 	- Added rocks from Scavenge at the waterfall one way drop.
 - **Map 2**
+   - Added a cluster of trees at the start to help prevent the death charge. 
 	- Changed the finale type to Scavenge. Survivors will holdout for 2 panic waves, then the scavenge section will start, and once finished the boat will arrive shortly after. Tanks will now spawn during the scavenge section just like Passing or Dead Center.
 	- Increased gascans required on finale to 10. Extra can in the beach shack, and ontop the lighthouse.
 	- Added a hittable log on the beach.
