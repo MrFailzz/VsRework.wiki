@@ -5,7 +5,7 @@
 - **Map 2**
    - Removed 3 out of 4 medkits in the gunshop.
 - **Map 3**
-   - Hallway path is now random like Campaign mode. The path to the toystore, or the stairwell can be open. Note: It will play the same path for each team/round.
+   - Hallway path is now random like Campaign mode. The path to the toystore, or the stairwell can be open. Note: It will give the same RNG for each team/round.
    - All escalators in the alarm event area will spawn. Survivors can now choose which path to take. 
 - **Map 4**
    - Added railings in the elevator.
@@ -18,7 +18,7 @@
 	- Added some fencing at the bottom of the slide.
 	- Opened up and detailed the closed off rooms by the carousel event. Sniper spawns in the one before the one way drop.
 - **Map 4**
-   - Pathway at the start is now random like Campaign mode. Barricade in between the carnival tents can now spawn. Note: It will play the same path for each team/round.
+   - Pathway at the start is now random like Campaign mode. Barricade in between the carnival tents can now spawn. Note: It will give the same RNG for each team/round.
 - **Map 5**
 	- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
 
@@ -44,18 +44,18 @@
 - **Map 3**
    - Added railings in the elevator.
    - Opened up and detailed the upper level cat walk in the grinder area. Optional path and shortcut for the survivors that will cost them some fall DMG.
-   - Added a new Witch event that is randomized. Survivors will have to traverse through an area with multiple Witches. They can spawn in either the abandoned building with the elevator, or the office building at the end.
+   - Added a new Witch event that is randomized. Survivors will have to traverse through an area with multiple Witches. They can spawn in either the abandoned building with the elevator, or the office building at the end. Note: It will give the same RNG for each team/round.
 
 ### Parish
 - **Map 1**
-   - Street pathway is now random like Campaign mode. One or multiple paths may be open including inside the diner, the arch alleyway, and the drop over the fence.
+   - Street pathway is now random like Campaign mode. One or multiple paths may be open including inside the diner, the arch alleyway, and the drop over the fence. Note: It will give the same RNG for each team/round.
 - **Map 2**
    - Added extra bushes and shrubs to the left and right sides of the park section.
    - Added some bushes and a humvee on the other side of the fence by the end.
 - **Map 3**
    - Added some fencing with covers by the overpass at the start.
-   - Added locked rooms with breakable doors that are random. These rooms will have supplies such as a gun, and medkit.
-   - Cemetery path is now random like in Campaign mode. There are four different pathways.
+   - Added locked rooms with breakable doors that are random. These rooms will have supplies such as a gun, and medkit. Note: It will give the same RNG for each team/round.
+   - Cemetery path is now random like in Campaign mode. There are four different pathways. Note: It will give the same RNG for each team/round.
 		
 ### Death Toll
 - **Map 4**
