@@ -12,7 +12,6 @@
 
 ### Dark Carnival
 - **Map 1**
-	- Added some bushes and trees to the starting area.
 	- Removed guaranteed Hunting Rifle spawn.
 	- Added a bus onto the highway after the motel.
 - **Map 2**
