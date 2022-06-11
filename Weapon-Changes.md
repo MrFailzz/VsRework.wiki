@@ -4,39 +4,37 @@
 - **Military Rifle**
     - Added Tank damage multiplier of 0.9
     - Dropoff multiplier decreased from 1.0 to 0.98
-   - Max range decreased from 8192 to 5000
-    - Gain range changed to 500
+   - Max range decreased from 8192 to 5
+4000
+    - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
     - Added Tank damage multiplier of 0.90
     - Dropoff multiplier decreased from 1.0 to 0.98
-   - Max range decreased to 6500
-    - Gain range changed to 500
+   - Max range decreased to 6000
+    - Gain range changed to 750
 - **AWP**
     - Damaged increased from 115 to 150
     - Damage dropoff multiplier from 1.0 decreased to 0.98
-    - Gain range changed to 500
+    - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 - **Scout**
     - Damaged increased from 105 to 115
-    - Dropoff multiplier from 1.0 decreased to 0.99
-    - Gain range changed to 500
+    - Dropoff multiplier from 1.0 decreased to 0.98
+    - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 ---
 ### **Assault Rifles** 
 - **AK47**
     - Added Tank damage multiplier of 0.9
-    - Max range increased from 3000 to 3500
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 750
 - **SCAR**
-    - Max range increased from 3000 to 3500
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 750
 - **M16**
-    - Max range increased from 3000 to 3500
-    - Gain range decreased from 1500 to 500
+    - Gain range decreased from 1500 to 750
 - **SG552**
-    - Max range increased from 3000 to 4000
-    - Gain range decreased from 1500 to 500
+    - Max range increased from 3000 to 3500
+    - Gain range decreased from 1500 to 750
 ---
 ### **T2 Shotguns**
 - **Tactical Shotgun**
