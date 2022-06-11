@@ -4,8 +4,7 @@
 - **Military Rifle**
     - Added Tank damage multiplier of 0.9
     - Dropoff multiplier decreased from 1.0 to 0.98
-   - Max range decreased from 8192 to 5
-4000
+   - Max range decreased from 8192 to 4000
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
