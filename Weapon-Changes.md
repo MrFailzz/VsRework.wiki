@@ -10,7 +10,7 @@
 - **Hunting Rifle**
     - Added Tank damage multiplier of 0.90
     - Dropoff multiplier decreased from 1.0 to 0.98
-   - Max range decreased to 6000
+   - Max range decreased from 8192 to 6000
     - Gain range changed to 750
 - **AWP**
     - Damaged increased from 115 to 150
