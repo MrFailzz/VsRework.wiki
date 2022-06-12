@@ -3,7 +3,7 @@
     - Added T1 weapons in the starting area.
     - Added railings in the elevator.
 - **Map 2**
-   - Removed 3 out of 4 medkits in the gunshop.
+   - Removed 3 of the 4 medkits in the gunshop.
 - **Map 3**
    - Hallway path is now random like Campaign mode. The path to the toystore, or the stairwell can be open. Note: It will give the same RNG for each team/round.
    - All escalators in the alarm event area will spawn. Survivors can now choose which path to take. 
@@ -23,18 +23,23 @@
 	- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
 
 ### Swamp Fever
+- **Map 1**
+   - Increased fog density in the swamp area after the ferry ride.
+   - Added a hittable log in the back of the swamp area.
 - **Map 2**
     - Increased fog density to limit survivor visibility.
     - Added a hittable log at the early tank fight area.
     - Added various rocks and trees in the early tank fight area.
    - Added more trees on the left and right side of the water section after the plane. 
     - Added extra bushes by the campfire.
+   - Added a hittable alarm car at the end of the map.
 - **Map 3**
     - Increased fog density to limit survivor visibility.
     - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
 
 ### Hard Rain
 - **Map 1**
+   - Added railings to the docks to block off death charges.
    - Detailed the open area across from the green house tank fight. Now it is a construction site.
    - Removed Hunting Rifle spawn.
 - **Map 2**
@@ -45,16 +50,15 @@
    - Added railings in the elevator.
    - Opened up and detailed the upper level cat walk in the grinder area. Optional path and shortcut for the survivors that will cost them some fall DMG.
    - Added a new Witch event that is randomized. Survivors will have to traverse through an area with multiple Witches. They can spawn in either the abandoned building with the elevator, or the office building at the end. Note: It will give the same RNG for each team/round.
+- **Map 5**
+    - Added railings to the docks to block off death charges.
 
 ### Parish
-- **Map 1**
-   - Street pathway is now random like Campaign mode. One or multiple paths may be open including inside the diner, the arch alleyway, and the drop over the fence. Note: It will give the same RNG for each team/round.
 - **Map 2**
    - Added extra bushes and shrubs to the left and right sides of the park section.
    - Added some bushes and a humvee on the other side of the fence by the end.
 - **Map 3**
    - Added some fencing with covers by the overpass at the start.
-   - Added locked rooms with breakable doors that are random. These rooms will have supplies such as a gun, and medkit. Note: It will give the same RNG for each team/round.
    - Cemetery path is now random like in Campaign mode. There are four different pathways. Note: It will give the same RNG for each team/round.
 		
 ### Death Toll
@@ -88,12 +92,12 @@
 - **Map 1**
 	- Added a ladder at the waterwheel house one way drop.
 	- Removed alarm car by the fire barricade.
-	- Changed Junkyard event to a holdout. Survivors no longer need to activate the generators.
+	- Reduced the amount of generators survivors have to start during the junkyard event. Randomized which generators survivors must activate. Note: It will give the same RNG for each team/round.
 	- Added a guaranteed Tank spawn at the end of the junkyard event when survivors drop the cargo container. This is the only Tank spawn on the map now.
 	- Modified the overseer office in the junkyard to be a makeshift saferoom, and a more defensible holdout spot.
 	- Added rocks from Scavenge at the waterfall one way drop.
 - **Map 2**
    - Added a cluster of trees at the start to help prevent the death charge. 
-	- Changed the finale type to Scavenge. Survivors will holdout for 2 panic waves, then the scavenge section will start, and once finished the boat will arrive shortly after. Tanks will now spawn during the scavenge section just like Passing or Dead Center.
-	- Increased gascans required on finale to 10. Extra can in the beach shack, and ontop the lighthouse.
+	- Changed the finale type to Scavenge. Survivors will holdout for 1 panic wave, then the scavenge section will start, and once finished the boat will arrive shortly after. Tanks will now spawn during the scavenge section just like Passing or Dead Center.
+	- Increased gascans required on finale to 10. Extra can at the car, and ontop the lighthouse.
 	- Added a hittable log on the beach.
