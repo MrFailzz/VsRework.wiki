@@ -33,7 +33,7 @@
     - Gain range decreased from 1500 to 750
    - Reserve ammo increased from 360 to 400
 - **SG552**
-Reload duration decreased from 3.4s to 2.9s
+   - Reload duration decreased from 3.4s to 2.9s
     - Gain range decreased from 1500 to 750
    - Reserve ammo increased from 360 to 400
 ---
