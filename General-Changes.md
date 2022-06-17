@@ -22,7 +22,6 @@
 - Removed variance in Jockeys control while riding survivors.
 - Reduced Jockeys riding movespeed from 200 to 187. Note: Survivors can still resist while grabbed which will increase/decrease the speed.
 - Increased Jockeys movespeed from 250 to 260.
-- Increased Jockeys leap power from 400 to 420.
 - Reduced Boomer vomit interval from 30s to 25s.
 - Infected can now break down doors in a single hit.
 ---
@@ -31,5 +30,5 @@
 - Witch damage to incapped survivors has been increased from 15 to 20.
 - Removed Tank bullet slowdown.
 - Decreased Tank movement speed from 210 to 205.
-- Increased Tank burning time to kill from 90s to 150s.
+- Increased Tank burning time to kill from 90s to 135s.
 - Tanks can now choose which rock they throw.
