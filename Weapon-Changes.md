@@ -2,24 +2,23 @@
 
 ### **Snipers**
 - **Military Rifle**
-    - Added Tank damage multiplier of 0.9
-    - Dropoff multiplier decreased from 1.0 to 0.98
-   - Max range decreased from 8192 to 4000
+   - Added Tank damage multiplier of 0.85
+   - Range modifier decreased from 1.0 to 0.98
+   - Max range decreased from 8192 to 4096
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
-    - Added Tank damage multiplier of 0.90
-    - Dropoff multiplier decreased from 1.0 to 0.98
-   - Max range decreased from 8192 to 6000
+    - Added Tank damage multiplier of 0.85
+    - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 750
 - **AWP**
     - Damaged increased from 115 to 150
-    - Damage dropoff multiplier from 1.0 decreased to 0.98
+    - Range modifier decreased from 1.0 decreased to 0.98
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 - **Scout**
     - Damaged increased from 105 to 115
-    - Dropoff multiplier from 1.0 decreased to 0.98
+    - Range modifier from 1.0 decreased to 0.98
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 ---
@@ -27,13 +26,16 @@
 - **AK47**
     - Added Tank damage multiplier of 0.9
     - Gain range decreased from 1500 to 750
+   - Reserve ammo decreased from 360 to 320
 - **SCAR**
     - Gain range decreased from 1500 to 750
 - **M16**
     - Gain range decreased from 1500 to 750
+   - Reserve ammo increased from 360 to 400
 - **SG552**
-    - Max range increased from 3000 to 3500
+Reload duration decreased from 3.4s to 2.9s
     - Gain range decreased from 1500 to 750
+   - Reserve ammo increased from 360 to 400
 ---
 ### **T2 Shotguns**
 - **Tactical Shotgun**
@@ -42,15 +44,22 @@
     - Changed Tank damage multiplier to 0.8
 ---
 ### **SMGS**
+- **MAC-10**
+   - Range modifier decreased from 0.84 to 0.82
+   - Reserve ammo decreased from 650 to 600
 - **MP5**
     - Reload duration decreased from 3.05s to 2.6s
+   - Range modifier increased from 0.84 to 0.85
 - **Uzi**
-   - Damage increased from 20 to 22
-    - Damage dropoff multiplier from 0.84 increased to 0.87
+   - Damage increased from 20 to 21
+   - Range modifier from 0.84 increased to 0.87
 ---
 ### **T1 Shotguns**
 - **Pump Shotgun**
-    - Pellet spread accuracy increased by 10%
+   - Pellet spread accuracy increased by 10%
+   - Reserve ammo increased from 72 to 80
+- **Chrome Shotgun**
+   - Reserve ammo increased from 72 to 80
 ---
 ### **Pistols**
 - **Magnum**
