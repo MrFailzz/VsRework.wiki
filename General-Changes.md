@@ -5,7 +5,7 @@
 - Decreased bot reaction time to players being grabbed from 500ms to 250ms.
 ---
 ### **Scoring Changes**
-- Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth 3/4 of the distance points on the map being played. 
+- Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth 75% of the distance points on the map being played. 
 - Defib penalty has been increased from 25pts to 50pts.
 ---
 ### **Director Changes**
