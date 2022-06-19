@@ -15,12 +15,12 @@
     - Damaged increased from 115 to 150
     - Range modifier decreased from 1.0 decreased to 0.98
     - Gain range changed to 750
-    - Reserve ammo decreased from 180 to 150
+    - Reserve ammo decreased from 180 to 120
 - **Scout**
     - Damaged increased from 105 to 115
     - Range modifier from 1.0 decreased to 0.98
     - Gain range changed to 750
-    - Reserve ammo decreased from 180 to 150
+    - Reserve ammo decreased from 180 to 120
 ---
 ### **Assault Rifles** 
 - **AK47**
