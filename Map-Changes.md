@@ -10,6 +10,8 @@
 - **Map 4**
    - Added railings in the elevator.
 
+---
+
 ### Dark Carnival
 - **Map 1**
 	- Removed guaranteed Hunting Rifle spawn.
@@ -21,6 +23,8 @@
    - Pathway at the start is now random like Campaign mode. Barricade in between the carnival tents can now spawn. Note: It will give the same RNG for each team/round.
 - **Map 5**
 	- Added new scaffold infected can climb ontop by the button to turn on the concert lights.
+
+---
 
 ### Swamp Fever
 - **Map 1**
@@ -36,6 +40,8 @@
 - **Map 3**
     - Increased fog density to limit survivor visibility.
     - Added a small shack, extra fences, rocks, and trees by the fire barrel area.
+
+---
 
 ### Hard Rain
 - **Map 1**
@@ -53,6 +59,8 @@
 - **Map 5**
     - Added railings to the docks to block off death charges.
 
+---
+
 ### Parish
 - **Map 2**
    - Added extra bushes and shrubs to the left and right sides of the park section.
@@ -60,6 +68,8 @@
 - **Map 3**
    - Added some fencing with covers by the overpass at the start.
    - Cemetery path is now random like in Campaign mode. There are four different pathways. Note: It will give the same RNG for each team/round.
+
+---
 		
 ### Death Toll
 - **Map 4**
@@ -70,10 +80,14 @@
 	- Added an ambulance outside the offices in the parking lot.
 - **Map 5**
 	- Added a roof onto the docks that infected can climb ontop of.
+
+---
 		
 ### Dead Air
 - **Map 4**
 	- Added button to turn off the metal detector alarm, and stop the horde event.
+
+---
 		
 ### Blood Harvest
 - **Map 3**
@@ -83,10 +97,14 @@
 	- Added new gauntlet event in the warehouse building. Survivors can turn it off by running to the office and pressing the button.
 	- Added optional one way drop behind the warehouse building. Survivors can skip the event if they decide to take this path.
 	- Added some extra flat traincars on the bridge at the end.
+
+---
 		
 ### Cold Stream
 - **Map 1**
 	- Removed horde event at the bunker. It is now open by default.
+
+---
 
 ### Last Stand
 - **Map 1**
