@@ -3,8 +3,8 @@
 ### **Snipers**
 - **Military Rifle**
    - Added Tank damage multiplier of 0.85
+   - Damage decreased to 80
    - Range modifier decreased from 1.0 to 0.98
-   - Max range decreased from 8192 to 4096
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
@@ -15,18 +15,17 @@
     - Damaged increased from 115 to 150
     - Range modifier decreased from 1.0 decreased to 0.98
     - Gain range changed to 750
-    - Reserve ammo decreased from 180 to 120
+    - Reserve ammo decreased from 180 to 150
 - **Scout**
     - Damaged increased from 105 to 115
     - Range modifier from 1.0 decreased to 0.98
     - Gain range changed to 750
-    - Reserve ammo decreased from 180 to 120
+    - Reserve ammo decreased from 180 to 150
 ---
 ### **Assault Rifles** 
 - **AK47**
     - Added Tank damage multiplier of 0.9
     - Gain range decreased from 1500 to 750
-   - Reserve ammo decreased from 360 to 320
 - **SCAR**
     - Gain range decreased from 1500 to 750
 - **M16**
