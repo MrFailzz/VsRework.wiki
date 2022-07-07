@@ -3,7 +3,7 @@
 ### **Snipers**
 - **Military Rifle**
    - Added Tank damage multiplier of 0.85
-   - Damage decreased to 80
+   - Damage decreased from 90 to 80
    - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
@@ -12,7 +12,7 @@
     - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 750
 - **AWP**
-    - Damaged increased from 115 to 150
+    - Damage increased from 115 to 150
     - Range modifier decreased from 1.0 decreased to 0.98
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
@@ -45,9 +45,9 @@
 ### **SMGS**
 - **MAC-10**
    - Range modifier decreased from 0.84 to 0.82
-   - Reserve ammo decreased from 650 to 600
 - **MP5**
-    - Reload duration decreased from 3.05s to 2.6s
+   - Damage increased from 26 to 27
+    - Reload duration decreased from 3.05s to 2.65s
    - Range modifier increased from 0.84 to 0.85
 - **Uzi**
    - Damage increased from 20 to 21
