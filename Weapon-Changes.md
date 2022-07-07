@@ -18,7 +18,7 @@
     - Reserve ammo decreased from 180 to 150
 - **Scout**
     - Damaged increased from 105 to 115
-    - Range modifier from 1.0 decreased to 0.98
+    - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 750
     - Reserve ammo decreased from 180 to 150
 ---
