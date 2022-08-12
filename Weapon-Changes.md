@@ -2,38 +2,38 @@
 
 ### **Snipers**
 - **Military Rifle**
-   - Added Tank damage multiplier of 0.85
-   - Damage decreased from 90 to 80
+   - Added Tank damage multiplier of 0.9
+   - Max range decreased from 8192 to 6600
    - Range modifier decreased from 1.0 to 0.98
-    - Gain range changed to 750
+    - Gain range changed to 500
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
-    - Added Tank damage multiplier of 0.85
+    - Added Tank damage multiplier of 0.9
     - Range modifier decreased from 1.0 to 0.98
-    - Gain range changed to 750
+    - Gain range changed to 500
 - **AWP**
-    - Damage increased from 115 to 150
+    - Damage increased from 115 to 175
     - Range modifier decreased from 1.0 decreased to 0.98
-    - Gain range changed to 750
-    - Reserve ammo decreased from 180 to 150
+    - Gain range changed to 500
+    - Reserve ammo decreased from 180 to 80
 - **Scout**
     - Damaged increased from 105 to 115
     - Range modifier decreased from 1.0 to 0.98
-    - Gain range changed to 750
+    - Gain range changed to 500
     - Reserve ammo decreased from 180 to 150
 ---
 ### **Assault Rifles** 
 - **AK47**
     - Added Tank damage multiplier of 0.9
-    - Gain range decreased from 1500 to 750
+    - Gain range decreased from 1500 to 500
 - **SCAR**
-    - Gain range decreased from 1500 to 750
+    - Gain range decreased from 1500 to 500
 - **M16**
-    - Gain range decreased from 1500 to 750
+    - Gain range decreased from 1500 to 500
    - Reserve ammo increased from 360 to 400
 - **SG552**
    - Reload duration decreased from 3.4s to 2.9s
-    - Gain range decreased from 1500 to 750
+    - Gain range decreased from 1500 to 500
    - Reserve ammo increased from 360 to 400
 ---
 ### **T2 Shotguns**
@@ -43,8 +43,6 @@
     - Changed Tank damage multiplier to 0.8
 ---
 ### **SMGS**
-- **MAC-10**
-   - Range modifier decreased from 0.84 to 0.82
 - **MP5**
    - Damage increased from 26 to 27
     - Reload duration decreased from 3.05s to 2.65s
