@@ -112,10 +112,9 @@
 	- Removed alarm car by the fire barricade.
 	- Reduced the amount of generators survivors have to start during the junkyard event. Randomized which generators survivors must activate. Note: It will give the same RNG for each team/round.
 	- Added a guaranteed Tank spawn at the end of the junkyard event when survivors drop the cargo container. This is the only Tank spawn on the map now.
-	- Modified the overseer office in the junkyard to be a makeshift saferoom, and a more defensible holdout spot.
+	- Removed the breakable wall at the overseer office. 
 	- Added rocks from Scavenge at the waterfall one way drop.
 - **Map 2**
-   - Added a cluster of trees at the start to help prevent the death charge. 
-	- Changed the finale type to Scavenge. Survivors will holdout for 1 panic wave, then the scavenge section will start, and once finished the boat will arrive shortly after. Tanks will now spawn during the scavenge section just like Passing or Dead Center.
+   - Added a cluster of trees at the start to help prevent the death charge.
 	- Increased gascans required on finale to 10. Extra can at the car, and ontop the lighthouse.
 	- Added a hittable log on the beach.
