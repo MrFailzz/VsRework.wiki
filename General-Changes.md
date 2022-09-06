@@ -7,10 +7,10 @@
 - Tanks are now guaranteed to spawn on every map.
 ---
 ### **Scoring Changes**
-- Health Bonus scoring to replace regular survival bonus. Maximum health bonus is worth 75% of the distance points on the map being played. 
 - Defib penalty has been increased from 25pts to 50pts.
 ---
 ### **Item Changes**
+- Rebalanced item and weapon spawns. Eg: Less medkits, and tier 2 weapons. 
 - Melee weapon damage against the tank has been reduced from 300 to 210 dmg.
 - Laser sight accuracy buff has been decreased from 80% to 40%.
 - Adrenaline duration has been decreased from 15s to 10s.
