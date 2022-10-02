@@ -12,7 +12,7 @@
     - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 500
 - **AWP**
-    - Damage increased from 115 to 175
+    - Damage increased from 115 to 150
     - Range modifier decreased from 1.0 decreased to 0.98
     - Gain range changed to 500
     - Reserve ammo decreased from 180 to 80
@@ -45,8 +45,7 @@
 ### **SMGS**
 - **MP5**
    - Damage increased from 26 to 27
-    - Reload duration decreased from 3.05s to 2.65s
-   - Range modifier increased from 0.84 to 0.85
+   - Reload duration decreased from 3.05s to 2.65s
 - **Uzi**
    - Damage increased from 20 to 21
    - Range modifier from 0.84 increased to 0.87
