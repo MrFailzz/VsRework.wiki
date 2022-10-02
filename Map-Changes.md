@@ -1,5 +1,5 @@
 ## General Changes
-- New ammo piles.
+- More ammo piles.
 - Revamped weapon spawns. As a general rule you will get T2s towards the end of the second level, or before the horde event on 4-5 map campaigns. On 2-3 map campaigns you will get them halfway through the first level typically.
 - QOL navmesh and clipping fixes.
 
