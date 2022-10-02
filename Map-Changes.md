@@ -1,3 +1,8 @@
+## General Changes
+- New ammo piles.
+- Revamped weapon spawns. As a general rule you will get T2s towards the end of the second level, or before the horde event on 4-5 map campaigns. On 2-3 map campaigns you will get them halfway through the first level typically.
+- QOL navmesh and clipping fixes.
+
 ### Dead Center
 - **Map 1**
     - Added T1 weapons in the starting area.
@@ -69,12 +74,33 @@
    - Added extra bushes and hedges to the left and right sides of the park section.
    - Added some bushes and a humvee on the other side of the fence by the end.
 - **Map 3**
+   - Added a crashed truck ontop of the overpass at the start.
    - Added some fencing with covers by the overpass at the start.
    - Cemetery path is now random like in Campaign mode. There are four different pathways. Note: It will give the same RNG for each team/round.
 
 ---
-		
+
+### No Mercy
+- **Map 3**
+   - Added some extra pipes to spawn behind in the sewer section.
+- **Map 4**
+   - Added collision to the railings in the elevator.
+- **Map 5**
+   - Added a railing on the roof to make death charges harder at the ladder chokepoint.
+
+---
+
+### Crash Course
+- **Map 1**
+   - Reduced the number of hittable cars.
+- **Map 2**
+   - Reduced the number of hittable cars.
+
+---
+
 ### Death Toll
+- **Map 1**
+   - Reduced the number of hittable cars.
 - **Map 4**
    - Added a metal panel to block the death charge at the start. 
    - Added a large dead tree by the front of the church.
@@ -115,5 +141,5 @@
    - Added rocks from Scavenge at the waterfall one way drop.
 - **Map 2**
    - Added a cluster of trees at the start to help prevent the death charge.
-   - Increased gascans required on finale to 10. Extra can at the car, and ontop the lighthouse.
+   - Decreased gascans required on finale to 6. Using the Normal, Advanced, and Expert difficulty gascan locations.
    - Added a hittable log on the beach.
