@@ -30,4 +30,4 @@
 - Decreased Tank movement speed from 210 to 205.
 - Increased Tank burning time to kill from 90s to 135s.
 - Tanks can now choose which rock they throw.
-- Hittables will only deal 60 dmg to downed survivors. 
+- Hittables will only deal 60 dmg to downed survivors (5 hits to kill). 
