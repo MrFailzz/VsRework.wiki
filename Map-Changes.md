@@ -11,6 +11,9 @@
     - Added railings in the elevator.
 - **Map 2**
    - Removed 3 medkits in the gunshop.
+   - Added a police car behind the cola store.
+   - Separated a section of the CEDA camp behind the cola store with chainlink fence.
+   - Added a bus and extra awning by the end saferoom.
 - **Map 3**
    - Hallway path is now random like Campaign mode. The path to the toystore, or the stairwell can be open. Note: It will give the same RNG for each team/round.
    - All escalators in the alarm event area will spawn. Survivors can now choose which path to take. 
