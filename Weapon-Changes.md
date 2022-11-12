@@ -2,9 +2,9 @@
 
 ### **Snipers**
 - **Military Rifle**
-   - Added Tank damage multiplier of 0.9
-   - Max range decreased from 8192 to 6600
-   - Range modifier decreased from 1.0 to 0.98
+    - Added Tank damage multiplier of 0.9
+    - Max range decreased from 8192 to 6600
+    - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 500
     - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
