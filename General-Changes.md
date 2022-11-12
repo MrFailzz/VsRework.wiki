@@ -4,7 +4,7 @@
 - Tanks and Witches are forced to spawn in the same spot for both teams.
 - Decreased bot reaction time to players being grabbed from 500ms to 250ms.
 - Random hordes have been removed.
-- Tanks are now guaranteed to spawn on every map.
+- Tanks are now guaranteed to spawn on every map except the first level of Dead Center, and No Mercy.
 ---
 ### **Scoring Changes**
 - Defib penalty has been increased from 25pts to 50pts.
