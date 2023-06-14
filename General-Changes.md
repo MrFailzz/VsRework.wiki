@@ -12,15 +12,11 @@
 ### **Item Changes**
 - Rebalanced item and weapon spawns.
 - Melee weapon damage against the tank has been reduced from 300 to 210 dmg.
-- Laser sight accuracy buff has been decreased from 80% to 40%.
-- Adrenaline duration has been decreased from 15s to 10s.
-- Adrenaline movement speed buff has been decreased from 260 to 250.
+- Laser sight accuracy buff has been decreased from 80% to 50%.
 ---
 ### **Infected Changes**
 - Removed variance in Jockeys control while riding survivors.
 - Reduced Jockeys riding movespeed from 200 to 187. Note: Survivors can still resist while grabbed which will increase/decrease the speed.
-- Increased Jockeys movespeed from 250 to 260.
-- Reduced Boomer vomit interval from 30s to 25s.
 - Infected can now break down doors in a single hit.
 ---
 ### **Boss Changes**
