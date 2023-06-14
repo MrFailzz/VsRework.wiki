@@ -2,28 +2,19 @@
 
 ### **Snipers**
 - **Military Rifle**
-    - Damage decreased from 90 to 75
+    - Damage decreased from 90 to 80
     - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 500
-    - Reserve ammo decreased from 180 to 150
 - **Hunting Rifle**
-    - Damage decreased from 90 to 75
+    - Damage decreased from 90 to 80
     - Range modifier decreased from 1.0 to 0.98
     - Gain range changed to 500
 ---
 ### **Assault Rifles** 
 - **AK47**
-    - Damage decreased from 58 to 52
     - Gain range decreased from 1500 to 500
-- **SCAR**
-    - Gain range decreased from 1500 to 500
-- **M16**
-    - Gain range decreased from 1500 to 500
-    - Reserve ammo increased from 360 to 400
 - **SG552**
     - Reload duration decreased from 3.4s to 2.9s
-    - Gain range decreased from 1500 to 500
-    - Reserve ammo increased from 360 to 400
 ---
 ### **T2 Shotguns**
 - **Tactical Shotgun**
@@ -33,24 +24,4 @@
 ---
 ### **SMGS**
 - **MP5**
-   - Damage increased from 26 to 27
-   - Reload duration decreased from 3.05s to 2.65s
-- **Uzi**
-   - Damage increased from 20 to 21
-   - Range modifier from 0.84 increased to 0.87
----
-### **T1 Shotguns**
-- **Pump Shotgun**
-   - Pellet spread accuracy increased by 10%
-   - Reserve ammo increased from 72 to 80
-- **Chrome Shotgun**
-   - Reserve ammo increased from 72 to 80
----
-### **Pistols**
-- **Magnum**
-    - Damage decreased from 80 to 58
-    - Max range decreased from 3500 to 3000
----
-### **Special Weapons**
-- **Grenade Launcher**
-    - Reserve ammo decreased from 30 to 15
+   - Reload duration decreased from 3.05s to 2.5s
